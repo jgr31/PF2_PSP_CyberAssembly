@@ -1,0 +1,6 @@
+<project name="CyberAssembly" default="jar" basedir=".">
+    <target name="clean"><delete dir="build"/><delete dir="dist"/></target>
+    <target name="compile"><mkdir dir="build/classes"/><javac srcdir="src" destdir="build/classes" release="17" encoding="UTF-8" includeantruntime="false"/></target>
+    <target name="jar" depends="compile"><mkdir dir="dist"/><jar destfile="dist/CyberAssembly.jar" basedir="build/classes"><manifest><attribute name="Main-Class" value="app.MainApp"/></manifest></jar></target>
+    <target name="run" depends="jar"><java jar="dist/CyberAssembly.jar" fork="true"/></target>
+</project>
