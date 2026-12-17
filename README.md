@@ -19,6 +19,3 @@ El darrer robot té un 5% de bateria i els altres un 80% (valors fixos per facil
 ## Proves
 - Configuració predeterminada: 3 estacions, 6 robots, 2 AGVs, cinta de 4 i 3 cotxes per robot. Resultat: 18/18 certificats, cinta buida i estacions lliures.
 - Configuració 1 estació, 4 robots, 2 AGVs, cinta d'1 i 2 cotxes per robot. Resultat: 8/8 certificats, cinta buida i estacions lliures.
-
-## Vídeo i lliurament
-Mostra el codi dels tres recursos compartits, explica per què s'utilitza cada mecanisme, executa el programa amb els valors predeterminats i mostra l'alerta, la prioritat i el resum final. El vídeo ha de durar com a màxim 5 minuts. Puja el projecte a GitHub i inclou l'enllaç al PDF de lliurament amb el teu nom complet. Revisa la rúbrica externa abans de lliurar.
